@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OrganiceDLoad.App/OrganiceDLoad.App.csproj" />
+    <Project Path="src/OrganiceDLoad.Core/OrganiceDLoad.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OrganiceDLoad.Tests/OrganiceDLoad.Tests.csproj" />
+  </Folder>
+</Solution>
